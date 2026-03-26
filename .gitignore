@@ -1,0 +1,22 @@
+# Ignore dataset folders
+train/
+test/
+val/
+data/
+
+# Ignore images
+*.jpg
+*.jpeg
+*.png
+
+# Ignore model weights
+*.h5
+*.pt
+*.pth
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/s
